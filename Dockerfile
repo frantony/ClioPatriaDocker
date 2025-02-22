@@ -1,6 +1,6 @@
 FROM swipl:9.3.17
 
-LABEL maintainer "Jacco.van.Ossenbruggen@vu.nl"
+LABEL maintainer "Antony Pavlov <antonynpavlov@gmail.com>"
 
 RUN \
  apt-get update && \
@@ -18,8 +18,8 @@ RUN mkdir $CLIOPATRIA_DIR
 
 WORKDIR $CLIOPATRIA_DIR
 
-ENV CLIOPATRIA_REPO https://github.com/ClioPatria/ClioPatria.git
-ENV CLIOPATRIA_REF  V3.1.1-51-ga0b30a5
+ENV CLIOPATRIA_REPO https://github.com/frantony/ClioPatria
+ENV CLIOPATRIA_REF  V3.1.1-52-g16d50c0
 
 
 RUN \
